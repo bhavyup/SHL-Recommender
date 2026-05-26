@@ -1,13 +1,3 @@
----
-title: shl-recommender
-emoji: 😻
-colorFrom: gray
-colorTo: red
-sdk: docker
-app_port: 8000
-pinned: false
----
-
 # SHL Conversational Recommender
 
 A deterministic, stateless FastAPI service that recommends SHL assessments from the official catalog. The system clarifies vague requests, supports refinement and comparison, and always returns a strict schema compliant response.
@@ -139,11 +129,3 @@ docker run --rm -p 8000:8000 shl-recommender
 
 ## Notes on determinism and safety
 Recommendations are derived only from the catalog allowlist. The system clamps any shortlist to 10 items and validates the shape of each recommendation before responding.
-
----
-title: shl-recommender
-sdk: docker
-app_port: 8000
----
-
->>>>>>> 2f158aa (Initial commit for HF Spaces)
